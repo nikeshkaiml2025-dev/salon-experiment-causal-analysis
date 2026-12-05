@@ -1,0 +1,15 @@
+dimension,segment,n_visits,trt_naive_diff_inr,ctrl_season_diff_inr,did_estimate_inr,ci_low_95,ci_high_95,p_value
+Outlet Format,Flagship,34327,586.07,432.36,156.57,47.36,265.78,0.005
+Outlet Format,Mall/TechPark,22340,594.77,361.2,231.08,105.11,357.05,0.0003
+Outlet Format,Neighborhood,36588,354.75,282.06,76.69,-1.5,154.88,0.0546
+Service Category,Bridal & Makeup,6242,877.92,715.55,221.52,-250.06,693.1,0.3572
+Service Category,Hair Color & Treatment,16958,735.13,528.44,219.17,52.3,386.04,0.01
+Service Category,Haircut & Styling,37038,240.47,163.93,79.62,-2.31,161.55,0.0568
+Service Category,Nails & Grooming,3720,415.37,162.29,263.09,72.32,453.86,0.0069
+Service Category,Skin & Facial,13584,261.11,301.49,-55.05,-252.12,142.02,0.584
+Service Category,Spa & Massage,15713,573.68,311.49,259.16,137.24,381.07,0.0
+Visit Type,Booked Appointment,65685,498.55,330.24,164.47,70.25,258.69,0.0006
+Visit Type,Walk-In (No Client ID),27570,527.02,394.02,146.31,6.2,286.43,0.0407
+Stylist Tier,Junior,24721,542.39,361.81,173.08,53.83,292.33,0.0044
+Stylist Tier,Master,29071,485.93,352.66,131.91,-17.12,280.93,0.0828
+Stylist Tier,Senior,39463,500.65,338.69,169.05,37.44,300.66,0.0118

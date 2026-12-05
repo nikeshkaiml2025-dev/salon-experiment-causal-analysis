@@ -1,0 +1,19 @@
+canonical_service_id,canonical_service_name,service_category,base_price_inr,duration_mins
+SRV-01,Classic Haircut,Haircut & Styling,450.0,35
+SRV-02,Creative Restyle Cut,Haircut & Styling,750.0,50
+SRV-03,Blowout & Styling,Haircut & Styling,600.0,40
+SRV-04,Global Hair Color,Hair Color & Treatment,2400.0,90
+SRV-05,Balayage & Highlights,Hair Color & Treatment,3800.0,120
+SRV-06,Keratin Smoothing,Hair Color & Treatment,4200.0,135
+SRV-07,Scalp Detox Ritual,Hair Color & Treatment,1100.0,45
+SRV-08,Aromatherapy Body Spa,Spa & Massage,2100.0,60
+SRV-09,Deep Tissue Massage,Spa & Massage,2400.0,60
+SRV-10,Ayurvedic Head Spa,Spa & Massage,850.0,35
+SRV-11,Hydra Glow Facial,Skin & Facial,1950.0,60
+SRV-12,De-Tan & Brightening,Skin & Facial,950.0,40
+SRV-13,Bridal Pre-Glow Facial,Skin & Facial,2800.0,75
+SRV-14,HD Bridal Makeup,Bridal & Makeup,8500.0,150
+SRV-15,Party & Occasion Makeup,Bridal & Makeup,3200.0,75
+SRV-16,Saree Draping & Hairdo,Bridal & Makeup,1500.0,45
+SRV-17,Gel Manicure & Nail Art,Nails & Grooming,1150.0,50
+SRV-18,Classic Pedicure & Spa,Nails & Grooming,900.0,45

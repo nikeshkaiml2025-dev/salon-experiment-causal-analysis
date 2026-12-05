@@ -1,0 +1,9 @@
+covariate,label,control_mean,treatment_mean,smd,abs_smd,p_value,balanced_lt_0_05
+pre_noshow_covariate,Pre-Period No-Show Rate,0.1564,0.1539,-0.0128,0.0128,0.5013,True
+pre_rev_covariate,Pre-Period Avg Revenue (INR),2124.6124,2132.9235,0.0056,0.0056,0.7674,True
+pre_booked_visits_filled,Pre-Period Booked Visits,5.778,5.8035,0.0098,0.0098,0.6077,True
+lead_time_hours,Booking Lead Time (hrs),32.1638,33.3527,0.034,0.034,0.0738,True
+is_weekend,Weekend Slot Share,0.3761,0.3659,-0.0211,0.0211,0.2674,True
+is_vip_member,VIP Member Share,0.2315,0.2399,0.0198,0.0198,0.2984,True
+is_did_treated_region,Coimbatore Region Share,0.5514,0.5485,-0.006,0.006,0.7531,True
+has_pre_client_history,Returning Client Share,0.99,0.9856,-0.0396,0.0396,0.0372,True

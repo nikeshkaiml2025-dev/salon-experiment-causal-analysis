@@ -1,0 +1,4 @@
+dropped_control_city,did_estimate_inr,ci_low_95,ci_high_95,p_value
+Madurai,186.09,86.19,286.0,0.0003
+Trichy,148.09,41.49,254.69,0.0065
+Salem,144.27,48.57,239.98,0.0031

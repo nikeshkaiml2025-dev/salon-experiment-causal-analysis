@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Generated full datasets (reproducible via `python -m src.data_generator --seed 42`)
+data/raw/*.csv
+data/processed/*.csv
+
+# Keep sample data and reports
+!data/sample/*.csv
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/

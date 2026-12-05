@@ -1,0 +1,177 @@
+stylist_id,outlet_id,stylist_name,stylist_tier,primary_specialty,experience_years,upsell_multiplier,stylist_noshow_adj
+STY-001,OUT-CBE-01,Kavya B.,Junior,Haircut & Styling,1,0.889,0.014
+STY-002,OUT-CBE-01,Divya C.,Junior,Hair Color & Treatment,2,0.943,0.014
+STY-003,OUT-CBE-01,Meenakshi D.,Junior,Skin & Facial,1,0.861,0.014
+STY-004,OUT-CBE-01,Nithya E.,Senior,Spa & Massage,5,1.001,-0.004
+STY-005,OUT-CBE-01,Ananya F.,Senior,Haircut & Styling,5,1.031,-0.004
+STY-006,OUT-CBE-01,Deepika G.,Senior,Bridal & Makeup,6,1.039,-0.004
+STY-007,OUT-CBE-01,Priya H.,Master,Hair Color & Treatment,13,1.246,-0.022
+STY-008,OUT-CBE-01,Shalini I.,Master,Nails & Grooming,10,1.243,-0.022
+STY-009,OUT-CBE-02,Ananya J.,Junior,Haircut & Styling,2,0.954,0.014
+STY-010,OUT-CBE-02,Deepika K.,Junior,Hair Color & Treatment,2,0.934,0.014
+STY-011,OUT-CBE-02,Priya L.,Junior,Skin & Facial,1,0.931,0.014
+STY-012,OUT-CBE-02,Shalini M.,Senior,Spa & Massage,3,1.011,-0.004
+STY-013,OUT-CBE-02,Keerthana N.,Senior,Haircut & Styling,6,1.039,-0.004
+STY-014,OUT-CBE-02,Swathi O.,Senior,Bridal & Makeup,6,1.034,-0.004
+STY-015,OUT-CBE-02,Janani P.,Master,Hair Color & Treatment,12,1.257,-0.022
+STY-016,OUT-CBE-02,Aishwarya Q.,Master,Nails & Grooming,9,1.215,-0.022
+STY-017,OUT-CBE-03,Keerthana R.,Junior,Haircut & Styling,2,0.909,0.014
+STY-018,OUT-CBE-03,Swathi S.,Junior,Hair Color & Treatment,2,0.936,0.014
+STY-019,OUT-CBE-03,Janani T.,Junior,Skin & Facial,1,0.932,0.014
+STY-020,OUT-CBE-03,Aishwarya A.,Senior,Spa & Massage,3,1.053,-0.004
+STY-021,OUT-CBE-03,Kavya B.,Senior,Haircut & Styling,6,1.028,-0.004
+STY-022,OUT-CBE-03,Divya C.,Senior,Bridal & Makeup,5,1.025,-0.004
+STY-023,OUT-CBE-03,Meenakshi D.,Master,Hair Color & Treatment,14,1.238,-0.022
+STY-024,OUT-CBE-03,Nithya E.,Master,Nails & Grooming,9,1.254,-0.022
+STY-025,OUT-CBE-04,Kavya F.,Junior,Haircut & Styling,1,0.895,0.014
+STY-026,OUT-CBE-04,Divya G.,Junior,Hair Color & Treatment,1,0.895,0.014
+STY-027,OUT-CBE-04,Meenakshi H.,Junior,Skin & Facial,2,0.942,0.014
+STY-028,OUT-CBE-04,Nithya I.,Senior,Spa & Massage,5,1.056,-0.004
+STY-029,OUT-CBE-04,Ananya J.,Senior,Haircut & Styling,6,1.047,-0.004
+STY-030,OUT-CBE-04,Deepika K.,Senior,Bridal & Makeup,6,1.044,-0.004
+STY-031,OUT-CBE-04,Priya L.,Master,Hair Color & Treatment,14,1.246,-0.022
+STY-032,OUT-CBE-04,Shalini M.,Master,Nails & Grooming,9,1.227,-0.022
+STY-033,OUT-CBE-05,Ananya N.,Junior,Haircut & Styling,2,0.922,0.014
+STY-034,OUT-CBE-05,Deepika O.,Junior,Hair Color & Treatment,1,0.929,0.014
+STY-035,OUT-CBE-05,Priya P.,Junior,Skin & Facial,2,0.876,0.014
+STY-036,OUT-CBE-05,Shalini Q.,Senior,Spa & Massage,5,1.03,-0.004
+STY-037,OUT-CBE-05,Keerthana R.,Senior,Haircut & Styling,5,1.021,-0.004
+STY-038,OUT-CBE-05,Swathi S.,Senior,Bridal & Makeup,4,1.032,-0.004
+STY-039,OUT-CBE-05,Janani T.,Master,Hair Color & Treatment,8,1.194,-0.022
+STY-040,OUT-CBE-05,Aishwarya A.,Master,Nails & Grooming,7,1.249,-0.022
+STY-041,OUT-CBE-06,Keerthana B.,Junior,Haircut & Styling,2,0.91,0.014
+STY-042,OUT-CBE-06,Swathi C.,Junior,Hair Color & Treatment,2,0.925,0.014
+STY-043,OUT-CBE-06,Janani D.,Junior,Skin & Facial,2,0.941,0.014
+STY-044,OUT-CBE-06,Aishwarya E.,Senior,Spa & Massage,5,1.064,-0.004
+STY-045,OUT-CBE-06,Kavya F.,Senior,Haircut & Styling,5,1.026,-0.004
+STY-046,OUT-CBE-06,Divya G.,Senior,Bridal & Makeup,3,1.066,-0.004
+STY-047,OUT-CBE-06,Meenakshi H.,Master,Hair Color & Treatment,9,1.182,-0.022
+STY-048,OUT-CBE-06,Nithya I.,Master,Nails & Grooming,10,1.186,-0.022
+STY-049,OUT-CBE-07,Kavya J.,Junior,Haircut & Styling,2,0.935,0.014
+STY-050,OUT-CBE-07,Divya K.,Junior,Hair Color & Treatment,1,0.924,0.014
+STY-051,OUT-CBE-07,Meenakshi L.,Junior,Skin & Facial,1,0.907,0.014
+STY-052,OUT-CBE-07,Nithya M.,Senior,Spa & Massage,5,1.045,-0.004
+STY-053,OUT-CBE-07,Ananya N.,Senior,Haircut & Styling,6,1.031,-0.004
+STY-054,OUT-CBE-07,Deepika O.,Senior,Bridal & Makeup,5,1.054,-0.004
+STY-055,OUT-CBE-07,Priya P.,Master,Hair Color & Treatment,9,1.209,-0.022
+STY-056,OUT-CBE-07,Shalini Q.,Master,Nails & Grooming,8,1.209,-0.022
+STY-057,OUT-CBE-08,Ananya R.,Junior,Haircut & Styling,2,0.935,0.014
+STY-058,OUT-CBE-08,Deepika S.,Junior,Hair Color & Treatment,2,0.906,0.014
+STY-059,OUT-CBE-08,Priya T.,Junior,Skin & Facial,2,0.934,0.014
+STY-060,OUT-CBE-08,Shalini A.,Senior,Spa & Massage,5,1.053,-0.004
+STY-061,OUT-CBE-08,Keerthana B.,Senior,Haircut & Styling,4,1.037,-0.004
+STY-062,OUT-CBE-08,Swathi C.,Senior,Bridal & Makeup,4,1.027,-0.004
+STY-063,OUT-CBE-08,Janani D.,Master,Hair Color & Treatment,12,1.169,-0.022
+STY-064,OUT-CBE-08,Aishwarya E.,Master,Nails & Grooming,12,1.177,-0.022
+STY-065,OUT-CBE-09,Keerthana F.,Junior,Haircut & Styling,1,0.89,0.014
+STY-066,OUT-CBE-09,Swathi G.,Junior,Hair Color & Treatment,1,0.932,0.014
+STY-067,OUT-CBE-09,Janani H.,Junior,Skin & Facial,1,0.909,0.014
+STY-068,OUT-CBE-09,Aishwarya I.,Senior,Spa & Massage,5,1.079,-0.004
+STY-069,OUT-CBE-09,Kavya J.,Senior,Haircut & Styling,4,1.062,-0.004
+STY-070,OUT-CBE-09,Divya K.,Senior,Bridal & Makeup,6,1.012,-0.004
+STY-071,OUT-CBE-09,Meenakshi L.,Master,Hair Color & Treatment,12,1.191,-0.022
+STY-072,OUT-CBE-09,Nithya M.,Master,Nails & Grooming,9,1.21,-0.022
+STY-073,OUT-CBE-10,Kavya N.,Junior,Haircut & Styling,1,0.868,0.014
+STY-074,OUT-CBE-10,Divya O.,Junior,Hair Color & Treatment,1,0.933,0.014
+STY-075,OUT-CBE-10,Meenakshi P.,Junior,Skin & Facial,2,0.902,0.014
+STY-076,OUT-CBE-10,Nithya Q.,Senior,Spa & Massage,5,0.997,-0.004
+STY-077,OUT-CBE-10,Ananya R.,Senior,Haircut & Styling,3,1.024,-0.004
+STY-078,OUT-CBE-10,Deepika S.,Senior,Bridal & Makeup,6,1.047,-0.004
+STY-079,OUT-CBE-10,Priya T.,Master,Hair Color & Treatment,9,1.268,-0.022
+STY-080,OUT-CBE-10,Shalini A.,Master,Nails & Grooming,12,1.213,-0.022
+STY-081,OUT-CBE-11,Ananya B.,Junior,Haircut & Styling,2,0.925,0.014
+STY-082,OUT-CBE-11,Deepika C.,Junior,Hair Color & Treatment,1,0.927,0.014
+STY-083,OUT-CBE-11,Priya D.,Junior,Skin & Facial,1,0.945,0.014
+STY-084,OUT-CBE-11,Shalini E.,Senior,Spa & Massage,4,1.051,-0.004
+STY-085,OUT-CBE-11,Keerthana F.,Senior,Haircut & Styling,5,1.004,-0.004
+STY-086,OUT-CBE-11,Swathi G.,Senior,Bridal & Makeup,3,1.021,-0.004
+STY-087,OUT-CBE-11,Janani H.,Master,Hair Color & Treatment,9,1.208,-0.022
+STY-088,OUT-CBE-11,Aishwarya I.,Master,Nails & Grooming,14,1.179,-0.022
+STY-089,OUT-CBE-12,Keerthana J.,Junior,Haircut & Styling,2,0.913,0.014
+STY-090,OUT-CBE-12,Swathi K.,Junior,Hair Color & Treatment,2,0.876,0.014
+STY-091,OUT-CBE-12,Janani L.,Junior,Skin & Facial,1,0.929,0.014
+STY-092,OUT-CBE-12,Aishwarya M.,Senior,Spa & Massage,4,1.065,-0.004
+STY-093,OUT-CBE-12,Kavya N.,Senior,Haircut & Styling,4,1.127,-0.004
+STY-094,OUT-CBE-12,Divya O.,Senior,Bridal & Makeup,4,1.052,-0.004
+STY-095,OUT-CBE-12,Meenakshi P.,Master,Hair Color & Treatment,8,1.156,-0.022
+STY-096,OUT-CBE-12,Nithya Q.,Master,Nails & Grooming,11,1.228,-0.022
+STY-097,OUT-MDU-01,Kavya R.,Junior,Haircut & Styling,2,0.908,0.014
+STY-098,OUT-MDU-01,Divya S.,Junior,Hair Color & Treatment,1,0.902,0.014
+STY-099,OUT-MDU-01,Meenakshi T.,Junior,Skin & Facial,1,0.952,0.014
+STY-100,OUT-MDU-01,Nithya A.,Senior,Spa & Massage,3,1.045,-0.004
+STY-101,OUT-MDU-01,Ananya B.,Senior,Haircut & Styling,5,1.009,-0.004
+STY-102,OUT-MDU-01,Deepika C.,Senior,Bridal & Makeup,3,0.99,-0.004
+STY-103,OUT-MDU-01,Priya D.,Master,Hair Color & Treatment,12,1.218,-0.022
+STY-104,OUT-MDU-01,Shalini E.,Master,Nails & Grooming,12,1.273,-0.022
+STY-105,OUT-MDU-02,Ananya F.,Junior,Haircut & Styling,2,0.949,0.014
+STY-106,OUT-MDU-02,Deepika G.,Junior,Hair Color & Treatment,2,0.905,0.014
+STY-107,OUT-MDU-02,Priya H.,Junior,Skin & Facial,2,0.891,0.014
+STY-108,OUT-MDU-02,Shalini I.,Senior,Spa & Massage,3,1.018,-0.004
+STY-109,OUT-MDU-02,Keerthana J.,Senior,Haircut & Styling,5,1.015,-0.004
+STY-110,OUT-MDU-02,Swathi K.,Senior,Bridal & Makeup,4,1.065,-0.004
+STY-111,OUT-MDU-02,Janani L.,Master,Hair Color & Treatment,14,1.248,-0.022
+STY-112,OUT-MDU-02,Aishwarya M.,Master,Nails & Grooming,9,1.232,-0.022
+STY-113,OUT-MDU-03,Keerthana N.,Junior,Haircut & Styling,2,0.919,0.014
+STY-114,OUT-MDU-03,Swathi O.,Junior,Hair Color & Treatment,2,0.9,0.014
+STY-115,OUT-MDU-03,Janani P.,Junior,Skin & Facial,1,0.906,0.014
+STY-116,OUT-MDU-03,Aishwarya Q.,Senior,Spa & Massage,3,1.003,-0.004
+STY-117,OUT-MDU-03,Kavya R.,Senior,Haircut & Styling,6,1.045,-0.004
+STY-118,OUT-MDU-03,Divya S.,Senior,Bridal & Makeup,6,1.087,-0.004
+STY-119,OUT-MDU-03,Meenakshi T.,Master,Hair Color & Treatment,13,1.216,-0.022
+STY-120,OUT-MDU-03,Nithya A.,Master,Nails & Grooming,14,1.229,-0.022
+STY-121,OUT-MDU-04,Kavya B.,Junior,Haircut & Styling,1,0.927,0.014
+STY-122,OUT-MDU-04,Divya C.,Junior,Hair Color & Treatment,1,0.908,0.014
+STY-123,OUT-MDU-04,Meenakshi D.,Junior,Skin & Facial,1,0.933,0.014
+STY-124,OUT-MDU-04,Nithya E.,Senior,Spa & Massage,4,1.086,-0.004
+STY-125,OUT-MDU-04,Ananya F.,Senior,Haircut & Styling,4,1.003,-0.004
+STY-126,OUT-MDU-04,Deepika G.,Senior,Bridal & Makeup,4,0.999,-0.004
+STY-127,OUT-MDU-04,Priya H.,Master,Hair Color & Treatment,7,1.272,-0.022
+STY-128,OUT-MDU-04,Shalini I.,Master,Nails & Grooming,7,1.215,-0.022
+STY-129,OUT-TRY-01,Ananya J.,Junior,Haircut & Styling,2,0.964,0.014
+STY-130,OUT-TRY-01,Deepika K.,Junior,Hair Color & Treatment,1,0.887,0.014
+STY-131,OUT-TRY-01,Priya L.,Junior,Skin & Facial,1,0.939,0.014
+STY-132,OUT-TRY-01,Shalini M.,Senior,Spa & Massage,4,1.028,-0.004
+STY-133,OUT-TRY-01,Keerthana N.,Senior,Haircut & Styling,4,1.035,-0.004
+STY-134,OUT-TRY-01,Swathi O.,Senior,Bridal & Makeup,5,1.05,-0.004
+STY-135,OUT-TRY-01,Janani P.,Master,Hair Color & Treatment,8,1.223,-0.022
+STY-136,OUT-TRY-01,Aishwarya Q.,Master,Nails & Grooming,8,1.239,-0.022
+STY-137,OUT-TRY-02,Keerthana R.,Junior,Haircut & Styling,2,0.919,0.014
+STY-138,OUT-TRY-02,Swathi S.,Junior,Hair Color & Treatment,1,0.895,0.014
+STY-139,OUT-TRY-02,Janani T.,Junior,Skin & Facial,2,0.894,0.014
+STY-140,OUT-TRY-02,Aishwarya A.,Senior,Spa & Massage,5,1.03,-0.004
+STY-141,OUT-TRY-02,Kavya B.,Senior,Haircut & Styling,3,1.0,-0.004
+STY-142,OUT-TRY-02,Divya C.,Senior,Bridal & Makeup,5,1.041,-0.004
+STY-143,OUT-TRY-02,Meenakshi D.,Master,Hair Color & Treatment,10,1.235,-0.022
+STY-144,OUT-TRY-02,Nithya E.,Master,Nails & Grooming,7,1.205,-0.022
+STY-145,OUT-TRY-03,Kavya F.,Junior,Haircut & Styling,2,0.95,0.014
+STY-146,OUT-TRY-03,Divya G.,Junior,Hair Color & Treatment,1,0.936,0.014
+STY-147,OUT-TRY-03,Meenakshi H.,Junior,Skin & Facial,1,0.915,0.014
+STY-148,OUT-TRY-03,Nithya I.,Senior,Spa & Massage,6,1.019,-0.004
+STY-149,OUT-TRY-03,Ananya J.,Senior,Haircut & Styling,4,1.047,-0.004
+STY-150,OUT-TRY-03,Deepika K.,Senior,Bridal & Makeup,3,1.045,-0.004
+STY-151,OUT-TRY-03,Priya L.,Master,Hair Color & Treatment,13,1.223,-0.022
+STY-152,OUT-TRY-03,Shalini M.,Master,Nails & Grooming,7,1.227,-0.022
+STY-153,OUT-SLM-01,Ananya N.,Junior,Haircut & Styling,1,0.976,0.014
+STY-154,OUT-SLM-01,Deepika O.,Junior,Hair Color & Treatment,2,0.894,0.014
+STY-155,OUT-SLM-01,Priya P.,Junior,Skin & Facial,2,0.876,0.014
+STY-156,OUT-SLM-01,Shalini Q.,Senior,Spa & Massage,6,1.022,-0.004
+STY-157,OUT-SLM-01,Keerthana R.,Senior,Haircut & Styling,6,1.076,-0.004
+STY-158,OUT-SLM-01,Swathi S.,Senior,Bridal & Makeup,3,1.018,-0.004
+STY-159,OUT-SLM-01,Janani T.,Master,Hair Color & Treatment,9,1.156,-0.022
+STY-160,OUT-SLM-01,Aishwarya A.,Master,Nails & Grooming,13,1.215,-0.022
+STY-161,OUT-SLM-02,Keerthana B.,Junior,Haircut & Styling,2,0.904,0.014
+STY-162,OUT-SLM-02,Swathi C.,Junior,Hair Color & Treatment,2,0.894,0.014
+STY-163,OUT-SLM-02,Janani D.,Junior,Skin & Facial,1,0.867,0.014
+STY-164,OUT-SLM-02,Aishwarya E.,Senior,Spa & Massage,5,0.996,-0.004
+STY-165,OUT-SLM-02,Kavya F.,Senior,Haircut & Styling,5,1.001,-0.004
+STY-166,OUT-SLM-02,Divya G.,Senior,Bridal & Makeup,3,1.007,-0.004
+STY-167,OUT-SLM-02,Meenakshi H.,Master,Hair Color & Treatment,13,1.307,-0.022
+STY-168,OUT-SLM-02,Nithya I.,Master,Nails & Grooming,13,1.185,-0.022
+STY-169,OUT-SLM-03,Kavya J.,Junior,Haircut & Styling,1,0.93,0.014
+STY-170,OUT-SLM-03,Divya K.,Junior,Hair Color & Treatment,2,0.972,0.014
+STY-171,OUT-SLM-03,Meenakshi L.,Junior,Skin & Facial,1,0.913,0.014
+STY-172,OUT-SLM-03,Nithya M.,Senior,Spa & Massage,4,1.063,-0.004
+STY-173,OUT-SLM-03,Ananya N.,Senior,Haircut & Styling,5,1.029,-0.004
+STY-174,OUT-SLM-03,Deepika O.,Senior,Bridal & Makeup,3,1.036,-0.004
+STY-175,OUT-SLM-03,Priya P.,Master,Hair Color & Treatment,10,1.213,-0.022
+STY-176,OUT-SLM-03,Shalini Q.,Master,Nails & Grooming,7,1.212,-0.022
